@@ -1,0 +1,15 @@
+.godot/
+.android/
+android/build/
+export_credentials.cfg
+*.keystore
+*.jks
+*.p12
+*.pem
+*.key
+.env*
+*.apk
+*.aab
+*.idsig
+*.pck
+.DS_Store
