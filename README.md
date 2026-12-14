@@ -2,7 +2,7 @@
 
 **An offline, top-down zombie survival game by Ak Games** · Godot 4.7.2 · Android ARM64
 
-[**Download Dead Hollow 1.2.0 for Android (.apk)**](https://github.com/akhilbehara999/Dead-Hollow/releases/download/v1.2.0/Dead-Hollow-1.2.0-ARM64.apk) · [Release notes](https://github.com/akhilbehara999/Dead-Hollow/releases/tag/v1.2.0) · [Report a bug](https://github.com/akhilbehara999/Dead-Hollow/issues)
+[**Download Dead Hollow 1.2.0 for Android (.apk)**](https://raw.githubusercontent.com/akhilbehara999/Dead-Hollow/downloads/Dead-Hollow-1.2.0-ARM64.apk) · [Release notes](https://github.com/akhilbehara999/Dead-Hollow/releases/tag/v1.2.0) · [Report a bug](https://github.com/akhilbehara999/Dead-Hollow/issues)
 
 A radio transmission is the first sign that Mira survived. As Kai, follow her trail from a makeshift shelter to the frozen slopes of Frostpeak. Keep enough food and water for the journey, bring survivors home, and prepare for a boss raid every ten days.
 
@@ -61,7 +61,7 @@ Combat targets nearby enemies automatically. Adjust control sizes, steering, dif
 Install **Godot 4.7.2 Standard**. Clone this repository and import `project.godot` in the project manager. Press **F5** to start, or run the following from a terminal with Godot on your PATH.
 
 ```sh
-git clone https://github.com/akhilbehara999/Dead-Hollow.git
+git clone --single-branch https://github.com/akhilbehara999/Dead-Hollow.git
 cd Dead-Hollow
 godot --headless --import
 godot
